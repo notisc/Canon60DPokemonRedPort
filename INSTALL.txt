@@ -1,0 +1,22 @@
+1. Build:   ./build.sh        (needs arm-none-eabi-gcc; gives gbemu/build/gbemu.mo)
+2. Card:    copy gbemu.mo      -> ML/MODULES/GBEMU.MO
+            your Pokemon ROM   -> ML/DATA/POKERED.GB   (rename the .gb file)
+3. Camera:  ML menu > Modules: enable "gbemu" (a reboot is needed), then
+            ML menu > Games > Game Boy, press SET to start.
+
+Controls
+  Cross keys          D-pad
+  SET                 A
+  Half-press shutter  B
+  Q                   Start   (tap)
+  INFO                Select  (tap)
+  PLAY                save game now
+  Zoom-in (+)         turbo on/off
+  MENU                save and quit
+Saves go to ML/DATA/POKERED.SAV.
+
+No Linux PC? Build in the cloud with GitHub (free):
+  1. Make a free account at github.com, create a new empty repository.
+  2. Upload the contents of this folder (including the hidden .github folder) to it.
+  3. Open the repo's "Actions" tab > "Build gbemu.mo" > Run workflow.
+  4. When it finishes, open the run and download the "gbemu-mo" artifact (a zip containing gbemu.mo).
